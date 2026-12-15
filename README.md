@@ -5,7 +5,7 @@ Projeto integrado de análise de vendas com Python, SQLite, n8n e Power BI, base
 ## Fluxo de dados
 ## Dashboard
 
-![Dashboard de Vendas Olist](dashboard-olist.png)
+![Dashboard de Vendas Olist](dashboard-olist.png.png)
 
 1. Os CSVs de origem da Olist ficam em `01_Dados`.
 2. `03_Python/scripts/carga_olist.py` valida e carrega os arquivos no SQLite.
